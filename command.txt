@@ -1,0 +1,3 @@
+npm init
+npm install express
+npm run start(create a env file aso and mention PORT=3000)
